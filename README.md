@@ -14,13 +14,9 @@
 
 ```yaml
 name:       Safaa Zaoui
-school:     Toronto Metropolitan University — B.Sc. Computer Science (Co-op)
-graduating: May 2028
+school:     Toronto Metropolitan University — B.Sc. Computer Science 
 building:   AI agents, LLM-powered apps & full-stack mobile apps
-currently:  Technical Liaison Support Specialist @ Benefithub (Dec 2023 – present)
 learning:   IBM AI Engineering Professional Certificate (in progress)
-languages:  English · French
-looking_for: SWE / AI internships & co-ops
 ```
 
 ### `> ls ~/tech-stack`
